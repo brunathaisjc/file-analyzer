@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  file-analyzer:
+    build: .
+    container_name: file-analyzer
+    volumes:
+      - .:/data
+    stdin_open: true
+    tty: true
+ 

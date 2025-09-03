@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
-"""
-Analisador de Arquivos - MVC
-Autor: Seu Nome
-Descrição: Analisa pastas e retorna quantidade e tamanho dos arquivos
-"""
+'''
+Analizador de pastas e arquivos. Ele o verifica o tamanho e a quantidade dos arquivos.
+'''
 
 from controllers.file_analyzer_controller import FileAnalyzerController
 
